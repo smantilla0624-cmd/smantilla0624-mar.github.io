@@ -40,7 +40,7 @@
 	position: absolute;
 	top: 0;
 	left: 0;
-	background: rgb(0, 0, 0, 0.6);
+	background: rgba(17, 132, 199, 0.6);
 }
 .info {
 	z-index: 1;
